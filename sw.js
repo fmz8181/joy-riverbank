@@ -1,4 +1,4 @@
-// Game revision b4d4b2152910
+// Game revision e4d133a364ba
 // One self-contained page. Only cache this game's own navigation.
 const home = new URL('./', self.location.href)
 const cacheName = 'joy-page:' + home.pathname
